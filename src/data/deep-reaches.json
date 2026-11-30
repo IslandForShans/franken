@@ -22,7 +22,7 @@
                     "prerequisites": [
                         "Yellow"
                     ],
-                    "description": "ACTION: Exhaust this card to choose a planet you control that has an attachment. Place 1 PDS from your reinforcements on that planet."
+                    "description": "ACTION: Exhaust this card to choose a planet you control that has an attachment. Place 1 structure from your reinforcements on that planet."
                 },
                 {
                     "id": "ta_ro",
@@ -39,7 +39,7 @@
                 {
                     "id": "ta_agent",
                     "name": "Len - The Appraiser",
-                    "description": "ACTION: Exhaust this card and choose a player. That player may select a planet they control and reveal the top 2 cards from a matching exploration deck, attaching the first revealed attachment to that planet. Otherwise, discard those cards and gain 2 trade goods."
+                    "description": "After a player explores a planet: You may exhaust this card to allow that player to reveal 2 additional cards from that planet’s exploration deck. If one of the revealed cards is an attachment, they may attach it to that planet and discard the other card. Otherwise, they discard both cards."
                 }
             ],
             "commanders": [
@@ -55,7 +55,7 @@
                     "id": "ta_hero",
                     "name": "Zat - Architect Savant",
                     "note": "Planetary Revaluation - Perfect Efficiency",
-                    "description": "ACTION: Attach the Grand Design card to a planet in your home system. Explore and ready each planet with a design attached to it, including the Grand Design. Then, purge this card."
+                    "description": "ACTION: Attach the Grand Design card to a planet in your home system. Explore and ready it. Then, purge this card."
                 }
             ],
             "promissory": [
@@ -76,7 +76,7 @@
                     "abilities": [
                         "Sustain Damage"
                     ],
-                    "description": "1 planet of your choice you control in this system has its resource and influence values increased by 1, and 1 planet of your choice controlled by another player in this system has its resource and influence values reduced by 1."
+                    "description": "1 planet you control in this system has its resource and influence values increased by 1, and 1 planet controlled by another player in this system has its resource and influence values reduced by 1."
                 }
             ],
             "mech": [
@@ -95,7 +95,7 @@
                 {
                     "id": "ta_starting_tech",
                     "name": "Ta Starting Tech",
-                    "note": "Choose 2 of the following:",
+                    "note": "Choose 1 of the following:",
                     "techs": [
                         {
                             "name": "Dark Energy Tap",
@@ -106,7 +106,7 @@
                             "tech_type": "Yellow"
                         },
                         {
-                            "name": "Psychoarcheology",
+                            "name": "Psychoarchaeology",
                             "tech_type": "Green"
                         }
                     ]
@@ -145,7 +145,7 @@
                     "name": "Safe Havens",
                     "synergy": [
                         {
-                            "primary": "Green",
+                            "primary": "Yellow",
                             "secondary": "Red"
                         }
                     ],
@@ -171,7 +171,7 @@
                 {
                     "id": "design_grand",
                     "name": "Grand Design - Pinnacle",
-                    "description": "This planet’s resource and influence values are doubled and it is treated as having all 3 planet traits. When you exhaust this planet, you may explore it."
+                    "description": "This planet’s resource and influence values are doubled and it is treated as having all 3 planet traits."
                 },
                 {
                     "id": "worldshaper_positive",
@@ -195,7 +195,7 @@
                 },
                 {
                     "id": "ashen_fif",
-                    "name": "Forged In Fire",
+                    "name": "Forged in Fire",
                     "description": "When you would place infantry from your reinforcements on the game board, you must produce those units instead. For each infantry you produce, return 1 captured infantry instead of spending resources."
                 }
             ],
@@ -259,7 +259,7 @@
                     "id": "ashen_commander",
                     "name": "Karos - Ember-Guide",
                     "note": "[Produce at least 2 hits during a BOMBARDMENT roll.]",
-                    "description": "When you roll for a units’ BOMBARDMENT ABILITY: For each hit produced, before applying modifiers, either gain 1 commodity or convert 1 commodity to a trade good."
+                    "description": "When you roll for a units’ BOMBARDMENT ABILITY: For each hit produced, before applying modifiers, you may gain 1 commodity or convert 1 commodity to a trade good."
                 }
             ],
             "heroes": [
@@ -267,14 +267,14 @@
                     "id": "ashen_hero",
                     "name": "Asera - Flame-Warden",
                     "note": "Ashfall Effigy - Hell From Above",
-                    "description": "ACTION: Choose 1 system. Each of your units on the game board may use its BOMBARDMENT against each planet in that system. Then, purge this card."
+                    "description": "ACTION: Choose 1 non-home system adjacent to 1 or more of your units with BOMBARDMENT. Each of your units on the game board may use its BOMBARDMENT against each planet in that system. Then, purge this card."
                 }
             ],
             "promissory": [
                 {
                     "id": "ashen_pn",
-                    "name": "From The Ashes",
-                    "description": "During a combat against a player that is not the Ashen Legion player. When 1 of your units would be destroyed during ground combat, it is not destroyed instead. Then, return this card to the Ashen Legion player. The Ashen Legion player then captures 1 infantry from the supply."
+                    "name": "From the Ashes",
+                    "description": "During a combat against a player other than the Ashen Legion player. When 1 of your units would be destroyed during ground combat, it is not destroyed instead. Then, return this card to the Ashen Legion player. The Ashen Legion player then captures 1 infantry from the supply."
                 }
             ],
             "flagship": [
@@ -353,7 +353,7 @@
                             "secondary": "Blue"
                         }
                     ],
-                    "description": "Roll 1 of your units BOMBARDMENT against a planet in an adjacent system. When you do, you may exhaust this card and cancel all of those hits to place infantry into coexistence on that planet up to the number of hits produced."
+                    "description": "ACTION: Exhaust this card and roll 1 of your units BOMBARDMENT against a planet in an adjacent system. When you do, you may cancel all of those hits to place infantry into coexistence on that planet up to the number of hits produced."
                 }
             ]
         },
@@ -368,7 +368,7 @@
                 {
                     "id": "crystellum_pow",
                     "name": "Pieces of a Whole",
-                    "description": "At the start of space combat, you may return up to 2 captured fighters from your faction sheet to place that many fighters from your reinforcements in the active system."
+                    "description": "At the start of space combat, you may remove up to 2 captured fighters from your faction sheet and place them in the active system."
                 }
             ],
             "faction_techs": [
@@ -380,7 +380,7 @@
                         "Blue",
                         "Blue"
                     ],
-                    "description": "During movement, you may exhaust this card and destroy 1 of your non-fighter ships on the board to apply +1 to the move value of a number of ships equal to the cost of the destroyed ship until the end of this tactical action."
+                    "description": "After you activate a system, you may exhaust this card and destroy 1 of your non-fighter ships on the board to apply +1 to the move value of a number of ships equal to the cost of the destroyed ship until the end of this tactical action."
                 },
                 {
                     "id": "crystellum_atom",
@@ -395,8 +395,8 @@
             "agents": [
                 {
                     "id": "crystellum_agent",
-                    "name": "Shardwright veyla - Fleet Control",
-                    "description": "After a player moves ships into the active system: You may exhaust this card to allow that player to place a number of fighters from their reinforcements in the active system up to the number of non-fighter ships in that system. If that player was another player, capture that many fighters from the supply."
+                    "name": "Shardwright Veyla - Fleet Control",
+                    "description": "After a player moves ships into the active system: You may exhaust this card to allow that player to place a number of fighters from their reinforcements in that system up to the number of non-fighter ships in that system. If that player was another player, capture that many fighters from the supply."
                 }
             ],
             "commanders": [
@@ -404,7 +404,7 @@
                     "id": "crystellum_commander",
                     "name": "High Architect Lumina - Lightkeeper",
                     "note": "[Have 12 fighters on the game board.]",
-                    "description": "When you produce fighters, you may place them in any system that contains 1 or more of your ships,  your command, token and no other player’s ships. You may produce 3 fighters for their cost insted of 2."
+                    "description": "When you produce fighters, you may place them in any system that contains 1 or more of your ships, your command token and no other player’s ships."
                 }
             ],
             "heroes": [
@@ -412,7 +412,7 @@
                     "id": "crystellum_hero",
                     "name": "Facet - Hive Mind Nexus",
                     "note": "Mirror - Infinite Reflections",
-                    "description": "ACTION: You may return any number of captured fighters from your faction sheet to place any number of units in any systems that contain at least 1 of your ships with a total cost of up to twice the amount of fighters returned. Then, purge this card."
+                    "description": "ACTION: Return any number of captured fighters from your faction sheet to place any number of units in any systems that contain at least 1 of your ships with a total cost of up to the amount of fighters returned. Then, purge this card."
                 }
             ],
             "promissory": [
@@ -456,6 +456,10 @@
                         {
                             "name": "Antimass Deflectors",
                             "tech_type": "Blue"
+                        },
+                        {
+                            "name": "Sarween Tools",
+                            "tech_type": "Yellow"
                         }
                     ]
                 }
@@ -464,7 +468,7 @@
                 {
                     "id": "crystellum_starting_fleet",
                     "name": "Crystellum Starting Fleet",
-                    "description": "1 Carrier, 1 Dreadnought, 1 Cruiser, 4 Fighters, 4 Infantry, 1 Space Dock"
+                    "description": "1 Carrier, 1 Dreadnought, 4 Fighters, 3 Infantry, 1 Space Dock"
                 }
             ],
             "commodity_values": [
@@ -480,14 +484,14 @@
                     "name": "Crystellum Home System",
                     "planets": [
                         {
-                            "name": "Prisma",
-                            "resource": 3,
-                            "influence": 0
+                            "name": "Spire",
+                            "resource": 2,
+                            "influence": 2
                         },
                         {
-                            "name": "Spire",
-                            "resource": 1,
-                            "influence": 2
+                            "name": "Prisma",
+                            "resource": 2,
+                            "influence": 0
                         }
                     ]
                 }
@@ -535,7 +539,7 @@
                         "Blue",
                         "Blue"
                     ],
-                    "description": "During your tactical actions, apply +1 to the move value of any ship that starts its movement in a system that contains a nexus token. You may treat nebulae as adjacent to each other for the purposes of movement."
+                    "description": "During your tactical actions, apply +1 to the move value of any ship that starts its movement in a system that contains a nexus token. After you activate a system, you may exhaust this card to treat nebulae as adjacent to each other until the end of this tactical action."
                 },
                 {
                     "id": "dream_liturgy1",
@@ -578,7 +582,7 @@
                 {
                     "id": "dream_commander",
                     "name": "Thul'morah - The Awakened One",
-                    "note": "[Have ships in 2 different anomalies.]",
+                    "note": "[Have ships in 2 different non-home anomalies.]",
                     "description": "When you cast votes, cast an additional number of votes equal to the number of planets in systems that contain 1 or more nexus tokens."
                 }
             ],
@@ -696,6 +700,11 @@
                     "id": "iron_modifications",
                     "name": "Modifications",
                     "description": "During setup, take the 6 salvage cards and place them in your reinforcements. While a salvage card is in your play area, the corresponding unit gains the abilities and values on that card, if they do not already have them."
+                },
+                {
+                    "id": "iron_ts",
+                    "name": "Trade Secrets",
+                    "description": "When you research a unit upgrade technology, you may discard 1 salvage card of that unit’s type to ignore all of that technology's prerequisites."
                 }
             ],
             "faction_techs": [
@@ -727,21 +736,21 @@
                     "prerequisites": [
                         "Yellow"
                     ],
-                    "description": "At the start of your turn, you may choose 1 of your non-fighter ships in a system that contains 1 or more of your units with PRODUCTION. Spend resources equal to the difference between that ship’s cost and the cost of another non-fighter ship in your reinforcements with a higher cost than the chosen ship to replace the chosen ship with that ship."
+                    "description": "At the start of your turn, you may choose 1 of your non-fighter ships on the game board. Spend resources equal to half the difference between that ship’s cost and the cost of another non-fighter ship in your reinforcements with a higher cost than the chosen ship to replace the chosen ship with that ship."
                 }
             ],
             "agents": [
                 {
                     "id": "iron_agent",
                     "name": "Shipwright Kastel - Master of Supply",
-                    "description": "ACTION: Choose a player and exhaust this card. You may allow that player to produce 1 unit in a system that contains one of their units with PRODUCTION, reducing the cost of the produced unit by 1. If that player was another player, produce that unit in a system containing your ships for half its cost, rounded up."
+                    "description": "ACTION: Choose a player and exhaust this card. That player may produce 1 unit in a system that contains one of their units with PRODUCTION. If that player was another player, you may produce that unit in a system containing your ships for half its cost, rounded up."
                 }
             ],
             "commanders": [
                 {
                     "id": "iron_commander",
                     "name": "Captain Vakros - Master of Logistics",
-                    "note": "[Have a salvage card in your play area.]",
+                    "note": "[Have 10 PRODUCTION in a single system.]",
                     "description": "Your mechs do not count against capacity when being transported or when in a space area that contains 1 or more of your ships with capacity. While your mechs are in the space area of a system they have PRODUCTION 1."
                 }
             ],
@@ -798,10 +807,6 @@
                             "tech_type": "Red"
                         },
                         {
-                            "name": "Sarween Tools",
-                            "tech_type": "Yellow"
-                        },
-                        {
                             "name": "Sling Relay",
                             "tech_type": "Blue"
                         }
@@ -846,7 +851,7 @@
                     "name": "Hyperstatic Relays",
                     "synergy": [
                         {
-                            "primary": "Red",
+                            "primary": "Yellow",
                             "secondary": "Green"
                         }
                     ],
@@ -856,23 +861,23 @@
             "other": [
                 {
                     "name": "War Sun Salvage",
-                    "description": "When you use this unit’s BOMBARDMENT ability, you may roll against each planet in its system.\nHellfire: After rolling for this unit’s BOMBARDMENT ability, you may discard this card to double all hits produced by this unit against 1 planet in that system.\nCost -2, Move +1"
+                    "description": "When you use this unit’s BOMBARDMENT ability, you may roll against each planet in its system.\nCost -2, Move +1"
                 },
                 {
                     "name": "Flagship Salvage",
-                    "description": "Slipspace Transfer: You may discard this card at the start of a round of combat to remove this unit from the board and place it in the active system.\nMove +1"
+                    "description": "This unit gains the SPACE CANNON, BOMBARDMENT, and ANTI-FIGHTER BARRAGE unit abilities with a value of 6.\nMove +1"
                 },
                 {
                     "name": "Dreadnought Salvage",
-                    "description": "At the start of space combat, you may choose 1 of your units of this type to roll 1 die. On a result equal to or greater than that unit's BOMBARDMENT value, produce 1 hit.\nDyadic Jump Drive: After you activate a system, you may discard this card to apply +2 to the MOVE value of each unit of this type on the board that you control.\nCapacity +1"
+                    "description": "When you roll for this unit’s BOMBARDMENT ability, apply +1 to its BOMBARDMENT value for each planet in this unit’s system.\nCapacity +1"
                 },
                 {
                     "name": "Carrier Salvage",
-                    "description": "While you are the active player, this unit may ignore the effects of anomalies.\nQuantum Translocation: After you activate a system, you may discard this card to allow this unit to transport ground forces out of systems that contain your command tokens.\nCombat +1"
+                    "description": "While you are the active player, this unit may ignore the effects of non-supernova anomalies.\nCombat +1"
                 },
                 {
                     "name": "Cruiser Salvage",
-                    "description": "This unit gains SPACE CANNON 8.\nSlip-Link: After a player moves ships into this unit’s system, you may discard this card to move up to 2 units of this type from adjacent systems into this unit’s system.\nCapacity +1"
+                    "description": "This unit gains SPACE CANNON 8.\nCost -1"
                 },
                 {
                     "name": "Destroyer Salvage",
@@ -1025,9 +1030,9 @@
             "name": "The Natau Priesthood",
             "abilities": [
                 {
-                    "id": "natau_cataclysm",
-                    "name": "Cataclysm",
-                    "description": "After creating the game board, you may replace 1 system that is adjacent to your home system with a random, red-backed tile."
+                    "id": "natau_aw",
+                    "name": "Amaluun’s Wrath",
+                    "description": "Once per combat, after 1 or more of your non-fighter ships is destroyed in a system that contains an anomaly, you may produce 1 hit against your opponent’s units."
                 },
                 {
                     "id": "natau_sp",
@@ -1110,7 +1115,7 @@
                     "abilities": [
                         "Sustain Damage"
                     ],
-                    "description": "DEPLOY: During the \"Commit Ground Forces\" step of your tactical action in a system that contains or is adjacent to an anomaly, you may commit 1 mech."
+                    "description": "DEPLOY: During the \"Commit Ground Forces\" step of your tactical actions in a system that contains or is adjacent to an anomaly, you may commit 1 mech."
                 }
             ],
             "starting_techs": [
@@ -1182,7 +1187,7 @@
                 {
                     "id": "valhavn_reave",
                     "name": "Reave",
-                    "description": "Once per turn, when you would win a ground combat on a planet you do not control, you may destroy each of your units on that planet to gain trade goods equal to that planet's resource value; that combat ends in a draw."
+                    "description": "Once per action, after you win a ground combat on a planet you do not control, you may destroy each of your units on that planet to gain trade goods equal to that planet's resource and influence value combined; that combat ends in a draw."
                 },
                 {
                     "id": "valhavn_bloodlust",
@@ -1230,7 +1235,7 @@
                 {
                     "id": "valhavn_agent",
                     "name": "Thorberg Skafhógg - Höfuthsmithur",
-                    "description": "At the end of a player’s turn: You may exhaust this card to allow that player to either place 1 PDS from their reinforcements onto a planet they control, or place 2 infantry from their reinforcements onto a planet that contains 1 or more of their PDS units. If that player was another player, gain 1 command token."
+                    "description": "At the end of a player’s turn: You may exhaust this card to allow that player to place 1 PDS from their reinforcements onto a planet they control. If that player was another player, place 2 infantry from your reinforcements on a planet containing 1 of your PDS units."
                 }
             ],
             "commanders": [
@@ -1338,11 +1343,11 @@
                     "name": "Yggdrasil Cannon",
                     "synergy": [
                         {
-                            "primary": "Yellow",
+                            "primary": "Red",
                             "secondary": "Blue"
                         }
                     ],
-                    "description": "After 1 or more of your units produces a hit during SPACE CANNON OFFENSE in a system containing your ships: You may cancel 1 of those hits to remove 1 ship from that unit's system and place it into the active system."
+                    "description": "After 1 or more of your units produces a hit during SPACE CANNON OFFENSE in a system containing your ships: You may cancel 1 of those hits to move 1 ship in that system into the active system, ignoring movement restrictions."
                 }
             ]
         },
@@ -1393,7 +1398,7 @@
             "commanders": [
                 {
                     "id": "migo_commander",
-                    "name": "Khal'Yth - The Presever",
+                    "name": "Khal'Yth - The Preserver",
                     "note": "[Control 3 planets that have technology specialties.]",
                     "description": "Planets you control that have technology specialties have their resource and influence values increased by 1."
                 }
@@ -1469,7 +1474,9 @@
                             "name": "Yuggoth",
                             "resource": 2,
                             "influence": 4,
-                            "technology_specialty": ["Green"],
+                            "technology_specialty": [
+                                "Green"
+                            ],
                             "legendary_ability": "Cerebral Archive - After you research a technology, you may exhaust this card to place a number of commodities on this card equal to the number of prerequisites on that technology.\nWhen you pass, you may remove 2 commodities from this card to research 1 technology."
                         }
                     ]
@@ -1527,7 +1534,7 @@
                 {
                     "id": "deep_es",
                     "name": "Energy Siphon",
-                    "description": "When you purge an exploration card for its effect, gain 1 command token."
+                    "description": "When you purge a non-fragment exploration card for its effect, gain 1 command token."
                 }
             ],
             "faction_techs": [
@@ -1539,7 +1546,7 @@
                         "Yellow",
                         "Yellow"
                     ],
-                    "description": "Systems that contain no planets and your ships gain PRODUCTION 2 as if they were 1 of your units.\nACTION: Exhaust this card to produce up to 2 units in a system containing your ships."
+                    "description": "Systems that contain no planets and your ships gain PRODUCTION 2 as if they were 1 of your units.\nACTION: Exhaust this card to produce up to 2 units in a system containing your ships and no planets."
                 },
                 {
                     "id": "deep_ilb",
@@ -1548,7 +1555,7 @@
                     "prerequisites": [
                         "Green"
                     ],
-                    "description": "After 1 of your neighbors produces 1 or more units, you may exhaust this card to produce 1 unit of a type that player produced in 1 of your systems that contains a unit with PRODUCTION."
+                    "description": "At the start of your turn, you may exhaust this card to produce 1 unit in a system containing your ships of a type matching a unit owned by another player in a system adjacent to this system."
                 }
             ],
             "agents": [
@@ -1694,12 +1701,12 @@
                 {
                     "id": "bloom_sf",
                     "name": "Sporefall",
-                    "description": "After you resolve the secondary ability of another player’s strategy card, you may place 1 infantry from your reinforcements into coexistence on a non-home planet they control adjacent to a planet you control that contains 1 of your ground forces."
+                    "description": "Once per strategic action, after another player resolves the secondary ability of one of your strategy cards, you may place 1 infantry from your reinforcements into coexistence on a non-home planet that player controls."
                 },
                 {
                     "id": "bloom_sd",
                     "name": "Strain Dispersal",
-                    "description": "During setup, gain your 3 strain cards and place them in your reinforcements. While your units are coexisting on a planet with a trait, place the corresponding card in your play area dormant side up. While you are coexisting on 3 or more planets with the same trait, flip the corresponding card to its active side."
+                    "description": "During setup, gain your 3 strain cards and place them in your reinforcements. While your units are coexisting on a planet with a trait, place the corresponding card in your play area dormant side up. While you are coexisting on 2 or more planets with the same trait, flip the corresponding card to its active side."
                 }
             ],
             "faction_techs": [
@@ -1733,10 +1740,8 @@
                     "cost": 2,
                     "combat": 6,
                     "move": 3,
-                    "capacity": 2,
-                    "abilities": [
-                        "Sustain Damage"
-                    ],
+                    "capacity": 1,
+                    "abilities": ["Sustain Damage"],
                     "description": "If the active system contains 1 or more of your coexisting units, this unit can move through systems that contain other players' ships."
                 }
             ],
@@ -1744,7 +1749,7 @@
                 {
                     "id": "bloom_agent",
                     "name": "Oo'ka - The Gardener",
-                    "description": "ACTION: You may exhaust this card and choose another player; they may ready 1 planet they control. If they do, you may place 1 infantry into coexistence on a non-home planet that player controls."
+                    "description": "ACTION: Exhaust this card and choose a player. That player may ready 1 planet they control that contains 1 or more of their ground forces. If that player was another player, you may place 1 infantry into coexistence on that planet."
                 }
             ],
             "commanders": [
@@ -1760,7 +1765,7 @@
                     "id": "bloom_hero",
                     "name": "Tref'ta - The Blight",
                     "note": "Fungal Bloom - Rapid Dispersal",
-                    "description": "ACTION: Place 1 infantry from your reinforcements on each planet your units are coexisting on. Then, for each of those planets that contains 3 or more of your ground forces, you may place 1 infantry from your reinforcements into coexistence on a non-home planet in or adjacent to that system. Then, purge this card. "
+                    "description": "ACTION: For each planet your units are coexisting on that contains 2 or more of your ground forces, you may place 1 infantry from your reinforcements into coexistence on a non-home planet in or adjacent to that system. Then, purge this card."
                 }
             ],
             "promissory": [
@@ -1807,7 +1812,7 @@
                 {
                     "id": "bloom_starting_fleet",
                     "name": "J'nahfa Starting Fleet",
-                    "description": "1 Carrier, 1 Cruiser, 2 Fighters, 3 Infantry, 1 Space Dock"
+                    "description": "3 Cruisers, 1 Fighter, 3 Infantry, 1 Space Dock"
                 }
             ],
             "commodity_values": [
@@ -1840,13 +1845,13 @@
                             "secondary": "Yellow"
                         }
                     ],
-                    "description": "After you produce 1 or more infantry, you may place up to 1 of the produced infantry into coexistence on different planets containing your coexisting units."
+                    "description": "After you produce 1 or more infantry, you may place up to 1 of the produced infantry into coexistence on a planet containing your coexisting units.\nYour infantry tokens on planets they are coexisting on do not need to be accompanied by your plastic pieces."
                 }
             ],
             "other": [
                 {
                     "id": "bloom_cultural",
-                    "name": "Neurtropic Dormant/Active",
+                    "name": "Neurotropic Dormant/Active",
                     "description": "Dormant: The amount of action cards you can have in your hand is increased by 1.\nActive: The amount of action cards you can have in your hand is increased by 2. When a player whose planet you are coexisting on draws an action card, you may exhaust this card to draw 1 action card."
                 },
                 {
@@ -1857,7 +1862,7 @@
                 {
                     "id": "bloom_hazardous",
                     "name": "Carnivorous Dormant/Active",
-                    "description": "Dormant: Apply +1 to your infantry's combat rolls while you are the defender.\nActive: Apply +1 to your infantry's combat rolls while you are the defender. Once per ground combat, after 1 or more of your opponents infantry are destroyed, you may place 1 infantry from your reinforcements on that planet."
+                    "description": "Dormant: Once per ground combat, after 1 or more of your opponents infantry are destroyed, you may place 1 infantry from your reinforcements on that planet.\nActive: Once per ground combat, after 1 or more of your opponents infantry are destroyed, you may place 1 infantry from your reinforcements on that planet. Apply +1 to your infantry's combat rolls while you are the defender."
                 }
             ]
         },
@@ -1873,6 +1878,11 @@
                     "id": "ossyra_mh",
                     "name": "Morbid Harmony",
                     "description": "At the end of your turn, if you have more damaged units with SUSTAIN DAMAGE on the board than not damaged, flip your faction technologies and mech to their requiem side, otherwise, flip them to their lament side; the other side has no effect."
+                },
+                {
+                    "id": "ossyra_hn",
+                    "name": "Hallowed Notes",
+                    "description": "You begin the game with your faction technologies and mech on their lament side."
                 }
             ],
             "faction_techs": [

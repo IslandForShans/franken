@@ -836,6 +836,12 @@ export const undraftableComponents = {
             type: "gain_extra"
         },
         {
+            name: "Trade Secrets",
+            faction: "The Iron Tide",
+            triggerComponent: "Salvage Collectors",
+            type: "gain_extra"
+        },
+        {
             name: "Neural Instruments",
             faction: "The Kha'Zyrr Net-Runners",
             triggerComponent: "Proxy Network",
@@ -879,6 +885,24 @@ export const undraftableComponents = {
         },
         {
             name: "Morbid Harmony",
+            faction: "The Choir of Ossyra",
+            triggerComponent: "Elegy",
+            type: "gain_extra"
+        },
+        {
+            name: "Hallowed Notes",
+            faction: "The Choir of Ossyra",
+            triggerComponent: "Tomb Resonance",
+            type: "gain_extra"
+        },
+        {
+            name: "Hallowed Notes",
+            faction: "The Choir of Ossyra",
+            triggerComponent: "Oblivion's Echo",
+            type: "gain_extra"
+        },
+        {
+            name: "Hallowed Notes",
             faction: "The Choir of Ossyra",
             triggerComponent: "Elegy",
             type: "gain_extra"
@@ -1366,7 +1390,7 @@ export const undraftableComponents = {
             type: "garbage"
         },
         {
-            name: "Runebearer Lothos - Revenant of the Arcanum",
+            name: "Lothos Yvollus - Revenant of the Arcanum",
             faction: "The Revenant Glory",
             reason: "Just Plain Garbage",
             type: "garbage"
@@ -1560,12 +1584,6 @@ export const undraftableComponents = {
             type: "garbage"
         },
         //DR
-        {
-            name: "Captain Vakros - Master of Logistics",
-            faction: "The Iron Tide",
-            triggerComponent: "Salvage Collectors",
-            type: "optional_swap"
-        },
         {
             name: "Keyn of the Hollow - The Watcher in Silence",
             faction: "The Choir of Ossyra",
