@@ -1382,7 +1382,6 @@
                     "name": "Synaptic Feedback Loop",
                     "tech_type": "Green",
                     "prerequisites": [
-                        "Green",
                         "Green"
                     ],
                     "description": "After you exhaust a planet that has a technology specialty, you may exhaust this card to ready that planet."
