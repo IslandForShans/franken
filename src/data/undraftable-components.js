@@ -1582,25 +1582,6 @@ export const undraftableComponents = {
             faction: "The Stoneborn Stratum",
             reason: "Unleashed counterpart",
             type: "garbage"
-        },
-        //DR
-        {
-            name: "Keyn of the Hollow - The Watcher in Silence",
-            faction: "The Choir of Ossyra",
-            triggerComponent: "Tomb Resonance",
-            type: "optional_swap"
-        },
-        {
-            name: "Keyn of the Hollow - The Watcher in Silence",
-            faction: "The Choir of Ossyra",
-            triggerComponent: "Oblivion's Echo",
-            type: "optional_swap"
-        },
-        {
-            name: "Keyn of the Hollow - The Watcher in Silence",
-            faction: "The Choir of Ossyra",
-            triggerComponent: "Elegy",
-            type: "optional_swap"
         }
     ],
 

@@ -1919,7 +1919,7 @@
                     "id": "ossyra_commander",
                     "name": "Keyn of the Hollow - The Watcher in Silence",
                     "note": "[There are 3 damaged ships on the game board.]",
-                    "description": "After an agenda is revealed, you may predict aloud an outcome of that agenda. If your prediction is correct, you may damage or repair one of your units."
+                    "description": "Apply +1 to your damaged ships combat rolls. Your ships gain +1 to their printed capacity value while not damaged."
                 }
             ],
             "heroes": [
@@ -2014,10 +2014,10 @@
                     "synergy": [
                         {
                             "primary": "Red",
-                            "secondary": "Green"
+                            "secondary": "Blue"
                         }
                     ],
-                    "description": "Your ships with a printed capacity value gain SUSTAIN DAMAGE. Apply +1 to each of your damaged ships combat rolls. At any time, you may exhaust this card to either repair 1 of your damaged units, or damage one of your units that has SUSTAIN DAMAGE."
+                    "description": "At any time, you may exhaust this card to either repair up to 2 of your damaged ships, or damage up to 2 of your ships that have SUSTAIN DAMAGE."
                 }
             ]
         }
