@@ -906,6 +906,12 @@ export const undraftableComponents = {
             faction: "The Choir of Ossyra",
             triggerComponent: "Elegy",
             type: "gain_extra"
+        },
+        {
+            name: "Origin Unknown",
+            faction: "The Deep",
+            triggerComponent: "Deep Starting Fleet",
+            type: "gain_and_draftable"
         }
     ],
 
@@ -1745,6 +1751,12 @@ export const undraftableComponents = {
             name: "Angdama - The Deep",
             faction: "The Deep",
             triggerComponent: "Origin Unknown",
+            type: "optional_swap"
+        },
+        {
+            name: "Angdama - The Deep",
+            faction: "The Deep",
+            triggerComponent: "Deep Starting Fleet",
             type: "optional_swap"
         }
     ],
